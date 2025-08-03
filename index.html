@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HELLO</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="eyes.png">
+</head>
+<body>
+    <h1>OLÁ</h1>
+    <h1>VOCÊ FOI SELECIONADO(A) PARA O MEU NOVO EXPERIMENTO</h1><br>
+    <h1>POR FAVOR</h1><br>
+    <h1>COLOQUE O CORAÇÃO NA JARRA</h1><br>
+    <h1>:)</h1><br>
+    <input type="text" id="input"><br>
+    <button id="enviar" width="200px" height="100px" onclick="check()">ENVIAR</button>
+    <p id="mensagem"></p>
+</body>
+<script>
+    function check() {
+            const password = document.getElementById('input').value;
+            
+            if (password == "GASTER") {
+                mensagem.innerHTML = ":)";
+                mensagem.style.color = "#40ff00";
+                setTimeout(() => {
+                    window.location = "dark.html";
+                }, 500);
+            } else {
+                mensagem.innerHTML = "...";
+                mensagem.style.color = "#40ff00";
+            }
+        }
+</script>
+</html>

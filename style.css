@@ -1,0 +1,13 @@
+body{
+    background-color: black;
+    font-family: wingdings;
+    -webkit-text-fill-color: white;
+    text-align: center;
+}
+#input{
+    -webkit-text-fill-color: rgb(0, 0, 0);
+}
+#enviar{
+    -webkit-text-fill-color: rgb(0, 0, 0);
+    font-family: wingdings;
+}
